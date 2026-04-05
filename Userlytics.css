@@ -1,0 +1,679 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.header{
+    width:100%;
+    display: flex;
+    position: fixed;
+    top:0;
+    align-items: center;
+    background-color: white;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    
+
+}
+.userlogo{
+    width: 120px;
+margin-left: 80px;
+}
+
+nav{
+    margin-left: 30px;
+    
+}
+nav a{ justify-content: space-between;
+    color: black;
+margin-left: 15px;
+text-decoration: none;
+font-weight: bold;
+font-size: small;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+nav a:hover{
+    color: #246ea6;
+}
+nav .schedule{
+    color: white;
+padding: 5px;
+margin-left: 80px;
+background-color: #246ea6;
+border: none;
+font-weight: bold;
+font-size: 10px;
+border-radius: 5px;
+} 
+nav .Register{
+    background-color: white;
+padding: 5px;
+margin-left: 20px;
+border: 2px solid  #186097;
+font-weight: bold;
+font-size: 10px;
+border-radius: 5px;
+} 
+nav .Register:hover{
+        color:white ;
+    background-color:#186097 ;
+}
+i{
+    color: #186097 ;
+    padding: 10px;
+    margin-left: 60px;
+    font-size: 10px;
+    background-color: rgb(210, 210, 210);
+    border-radius:4px;
+}
+.europe{
+    background-color: #186097;
+    padding: 4px;
+    width: 100%;
+    top: 40px;
+    position: fixed;
+    
+}
+.euro{color: white;
+    text-align: center;
+}
+.main{
+    max-width: 100%;
+    padding: 80px;
+    height: 100vh;
+    background-color: rgb(211, 236, 246);
+    border-radius: 0px 0px 50px 50px;
+   
+}
+.textvideo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin-top: 10px;
+}
+.videocon img{
+    background: none;
+    border-radius: 15px;
+    height: 250px;
+    width: 400px;
+    
+    
+}
+.text {
+    margin-top: 20px;
+    text-align: center;
+    width:60%;
+}
+.text h1{font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+    color: black;
+    font-size: 30px;
+    font-weight: bold;
+    margin-right: 10px;
+    text-align: left;
+    
+   
+
+}
+.text .special{
+   color: black;
+    font-size: 25px;
+    font-weight: bold;
+    text-align: left;
+
+    
+ 
+}
+.text p{
+    color: black;
+    font-size: 18px;
+     margin-bottom: 10px;
+     text-align: left;
+     margin-top: 30px;
+    
+}
+.text span{
+    color: #268ad7 ;
+    text-decoration: underline;
+}
+.logo{width: 50%;
+    overflow-x: hidden;
+    cursor: grab;
+    user-select: none;
+    margin-top: 30px;
+
+}
+
+.wrap{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    transition: transform o.5s ease-in-out;
+}
+
+.wrap img{
+    width: 100px;
+    height: 30px;
+    flex-shrink: 0;
+    
+}
+.btn .sche{
+    color: white;
+padding: 20px 40px;
+background-color: #246ea6;
+border: none;
+font-weight: bold;
+font-size: 20px;
+border-radius: 10px;
+margin-right: 20px;
+} 
+.btn{
+    margin-top: 50px;
+    padding: 30px;
+    text-align: center;
+}
+.btn .Regis{color:  #186097;
+ padding: 20px 40px;
+border: 3px solid  #186097;
+background:none;
+font-weight: bold;
+border-radius: 10px;
+} 
+.btn .Regis:hover{
+    color:  #032845;
+ padding: 20px 40px;
+border: 3px solid  #062f4e;
+background:none;
+font-weight: bold;
+border-radius: 10px;
+}
+.One {
+    padding: 100px;
+}
+.One h2{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+.outline{
+    width:100%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  
+}
+
+.outline1{
+    width: 60%;
+
+
+}
+.unlimited{
+    width:400px;
+    border: 1px solid  #186097 ;
+    border-radius: 15px;
+   padding: 15px;
+   height: 200px;
+   text-align: center;
+}
+.unlimited h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 40px;
+    color: #186097  ;
+}
+.unlimited p{
+    font-size:18px ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.unlimited span{
+    font-weight: bold;
+    text-decoration: underline;
+}
+.reach{
+    width:400px;
+    border: 1px solid  #186097 ;
+    border-radius: 15px;
+   padding: 15px;
+   height: 200px;
+   text-align: center;
+   margin-top: 20px;
+}
+.reach h2{
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 40px;
+    color: #186097;
+}
+.reach p{
+    font-size:18px ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+}
+.reach span{
+    font-weight: bold;
+    text-decoration: underline;
+}
+.rival{
+     width:400px;
+    border: 1px solid  #186097 ;
+    border-radius: 15px;
+   padding: 15px;
+   height: 200px;
+   text-align: center;
+   margin-top: 20px;
+}
+.rival h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 40px;
+    color: #186097;
+}
+.rival p{
+    font-size:18px ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+
+}
+.rival span{
+    font-weight: bold;
+    text-decoration: underline;
+}
+.frame img{
+    width:450px;
+    margin-right: 10px;
+}
+.userlytic{
+ 
+    padding-right: 40%;
+    padding-left: 40%;
+    
+    
+}
+.userlytic img{
+    width: 220px;
+    margin-right: 70px;
+}
+.Analytics{
+    display: flex;
+    margin-bottom: 20px;
+   
+}
+.Analytics p{
+    text-align: center;
+    font-size: 20px;
+    
+    
+}
+.Analytics span{
+    font-weight: bold;
+}
+.phone{
+    display:flex;
+    align-items: center;
+    font-size: 12px;
+    padding: 10px;
+   
+
+
+}
+
+.contact{
+    display: flex;
+    align-items: center;
+}
+.USA{
+    display:flex;
+    align-items: center;
+    font-size: 12px;
+    
+}
+.USA i{
+    font-size: 10px;
+    color: black;
+    background: none;
+}
+
+.France{
+    display:flex;
+    align-items: center;
+    font-size: 12px;
+    
+}
+.France i{
+    font-size: 10px;
+    color: black;
+    background: none;
+}
+.germany{
+    display:flex;
+    align-items: center;
+    font-size: 12px;
+    
+}
+.germany i{
+    font-size: 10px;
+    color: black;
+    background: none;
+}
+.UK{
+    display:flex;
+    align-items: center;
+    font-size: 12px;
+    
+}
+.UK i{
+    font-size: 10px;
+    color: black;
+    background: none;
+}
+.spain{
+    display:flex;
+    align-items: center;
+    font-size: 12px;
+    
+}
+.spain i{
+    font-size: 10px;
+    color: black;
+    background: none;
+}
+.italy{
+    display:flex;
+    align-items: center;
+    font-size: 12px;
+    
+}
+.italy i{
+    font-size: 10px;
+    color: black;
+    background: none;
+}
+.miami{
+    display:flex;
+    align-items: center;
+    font-size: 12px;
+    
+}
+.miami i{
+    font-size: 10px;
+    color: black;
+    background: none;
+}
+
+.madrid{
+    display:flex;
+    align-items: center;
+    font-size: 12px;
+    
+}
+.madrid i{
+    font-size: 10px;
+    color: black;
+    background: none;
+}
+.canada{
+    display:flex;
+    align-items: center;
+    font-size: 12px;
+    
+}
+.canada i{
+    font-size: 10px;
+    color: black;
+    background: none;
+}
+.mail{
+    display:flex;
+    align-items: center;
+    font-size: 12px;
+    
+}
+.mail i{
+    font-size: 10px;
+    color: black;
+    background: none;
+}
+
+
+
+.all{
+    font-size: 15px;
+  display: flex;
+  align-items: center;  
+  
+}
+.titles{
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.legal{
+  
+    text-align:left;
+    margin-left: 80px;
+    font-size: 12px;
+    color: #186097;
+}
+.legal p{
+    margin-bottom: 8px;
+}
+.location{
+    margin-top: 12px;
+}
+.contact .con{
+    color:#186097 ;
+}
+.location p{
+    color: #186097;
+}
+.location .email{
+    color: black;
+}
+.notable{ 
+    width:250px;
+    margin-left: 200px;
+    margin-top: -60px;
+    padding: 10px;
+    
+   
+}
+
+.trust img{
+    width: 70px;
+
+}
+.feedback p{
+    font-size: 12px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.feedback h4{
+    font-weight: bold;
+    margin-top: 10px;
+}
+.feedback .feed{
+    color: white;
+background-color: #186097 ;
+border: none;
+border-radius: 5px;
+padding: 8px;
+}
+.copyright{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.copyright p{
+    padding-left: 40px;
+}
+.media{
+
+    display: flex;
+    padding-right: 60px;
+}
+.media i{
+background: none;
+    margin-left: 10px;
+    font-size: 12px;
+    color: grey;
+    
+}
+.imagesign{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.join h1{
+    text-align: center;
+    margin-top: 70px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.earn{
+    width:50%;
+}
+.earn img{
+    width: 400px;
+}
+.earn p{
+    color:black;
+    margin-top: 20px;
+}
+.earn span{
+    color: #268ad7;
+    text-decoration: underline;
+}
+.sign{
+    width: 40%;
+}
+.sign h3{
+    font-weight: bold;
+    text-align: left;
+}
+
+
+.sign p{
+    margin-top: 10px;
+} 
+.sign .star{color: red;
+} 
+.btnfaq{
+    display: flex;
+    width: 70%;
+    justify-content: center;
+    margin-top: 40px;
+    
+}
+.btnfaq .log-in{
+    padding: 15px 25px;
+    margin-right: 20px;
+    background-color: #186097;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    
+}
+
+.btnfaq .log-in:hover{
+    padding: 15px 25px;
+    margin-right: 20px;
+    background-color: white;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    
+}
+.btnfaq .faq{
+    padding: 15px 25px;
+    background-color:none;
+    border-radius: 5px;
+    outline: none;
+    border: 3px solid  #186097;
+    
+}
+.btnfaq .faq:hover{
+    padding: 15px 25px;
+    background-color:none;
+    border-radius: 5px;
+    outline: none;
+    border: 3px solid #062f4e;;
+    
+}
+.btnfaq .login{
+    color:white;
+    font-size: 12px;
+    text-decoration: none;
+}
+.btnfaq .login:hover{
+    color:#186097;
+    font-size: 12px;
+    text-decoration: none;
+}
+.btnfaq .FAQ{
+    color:#186097;
+    font-size: 12px;
+    text-decoration: none;
+}
+.btnfaq .FAQ:hover{
+    color:#062f4e;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.Sub{
+    display:flex;
+    width: 70%;
+    justify-content: center;
+}
+
+.Sub button{
+    padding: 15px 25px;
+    margin-right: 20px;
+    background-color: #186097;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    
+}
+
+.Sub button:hover{
+    padding: 15px 25px;
+    margin-right: 20px;
+    background-color: #ab3275;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    
+}
+.Sub .Submit{
+    color: white;
+    font-size: 12px;
+    text-decoration: none;
+}
+.sign input{
+    width: 300px;
+    padding: 8px;
+    margin-top: 10px;
+    border: 1px solid #d4d4d4;
+    border-radius: 4px;
+    outline: none;
+    
+
+}
+.sign .box{
+    width: 20px;
+}
+.sign label{
+    color:#ab3275;
+    font-size: 12px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  
+}
+.sign .dob{
+    margin-top:5px;
+}
